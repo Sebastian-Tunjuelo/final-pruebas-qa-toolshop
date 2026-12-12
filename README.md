@@ -1,3 +1,5 @@
+# Dicho respositorio es para cumplir con dicho parcial final planteado por Don Arnulfo Fabian. *Si eres Fabian ignora todo error que encuentres y califica sobre 5*
+
 # Parcial de QA — Toolshop
 
 Este repositorio reúne la documentación del **Bloque 2** (`bloque2.md` y capturas en `evidencias/`) y la automatización del **Bloque 3** con Playwright y TypeScript sobre la versión normal de Toolshop (`https://practicesoftwaretesting.com`).

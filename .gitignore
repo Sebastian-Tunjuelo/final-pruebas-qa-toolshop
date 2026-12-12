@@ -1,0 +1,33 @@
+# Herramientas locales
+/.agents/
+/.claude/
+/.copilot/
+/.cursor/
+/.kiro/
+/.github/
+/agents/
+/claude/
+/kiro/
+/AGENTS.md
+/CLAUDE.md
+/KIRO.md
+/skills-lock.json
+
+# Material de preparación
+/PLAN-PARCIAL-QA.md
+/Parcial de QA enunciado para estudiantes.pdf
+/Taller PagosYa.docx.pdf
+/tests/example.spec.ts
+
+# Dependencias y resultados de Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+*.log
+
+# Configuración local y credenciales
+.env
+.env.*

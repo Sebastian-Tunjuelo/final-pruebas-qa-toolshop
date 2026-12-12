@@ -2,6 +2,8 @@
 
 # Parcial de QA — Toolshop
 
+**Bloque 1** https://docs.google.com/document/d/1U5w1ujyNnUlVBhZ6c_3ECS9f06quHiutZ_KrktjPKOI/edit?tab=t.0
+
 Este repositorio reúne la documentación del **Bloque 2** (`bloque2.md` y capturas en `evidencias/`) y la automatización del **Bloque 3** con Playwright y TypeScript sobre la versión normal de Toolshop (`https://practicesoftwaretesting.com`).
 
 Cada prueba inicia sesión automáticamente mediante el fixture `sesionIniciada` (`auto: true`) en `fixtures/toolshop.fixture.ts`. Los selectores y acciones de interfaz están encapsulados en `pages/`.

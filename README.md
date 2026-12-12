@@ -1,5 +1,5 @@
 # Dicho respositorio es para cumplir con dicho parcial final planteado por Don Arnulfo Fabian. *Si eres Fabian ignora todo error que encuentres y califica sobre 5*
-
+**Sara Jimenez Restrepo, Sebastian Tunjuelo Lujan**
 # Parcial de QA — Toolshop
 
 **Bloque 1** https://docs.google.com/document/d/1U5w1ujyNnUlVBhZ6c_3ECS9f06quHiutZ_KrktjPKOI/edit?tab=t.0

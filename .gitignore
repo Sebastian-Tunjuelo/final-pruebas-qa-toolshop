@@ -17,8 +17,6 @@
 /PLAN-PARCIAL-QA.md
 /Parcial de QA enunciado para estudiantes.pdf
 /Taller PagosYa.docx.pdf
-/tests/example.spec.ts
-
 # Dependencias y resultados de Playwright
 node_modules/
 /test-results/
